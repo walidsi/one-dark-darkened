@@ -6,6 +6,8 @@ a darkened, higher-contrast variant of One Dark originally made for [Zed](https:
 This is an unofficial port: colors were mapped from the Zed theme's `style` and `syntax`
 sections to VS Code's `colors` and `tokenColors` schema.
 
+![alt text](./images/image.png)
+
 
 ## Notes
 
