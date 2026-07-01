@@ -1,0 +1,31 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21252c"/>
+      <stop offset="100%" stop-color="#17191d"/>
+    </linearGradient>
+    <linearGradient id="moon" x1="30" y1="30" x2="98" y2="98" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#85c1ff"/>
+      <stop offset="100%" stop-color="#74ade8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="128" height="128" rx="26" fill="url(#bg)"/>
+  <rect x="1" y="1" width="126" height="126" rx="25" fill="none" stroke="#2f323b" stroke-width="1.5"/>
+
+  <!-- darkened moon: full disc with an offset dark disc cut out -->
+  <g>
+    <circle cx="64" cy="56" r="30" fill="url(#moon)"/>
+    <circle cx="76" cy="46" r="27" fill="#17191d"/>
+  </g>
+
+  <!-- palette dots: signature One Dark accent colors -->
+  <g>
+    <circle cx="34" cy="98" r="6" fill="#e06c75"/>
+    <circle cx="52" cy="98" r="6" fill="#e5c07b"/>
+    <circle cx="70" cy="98" r="6" fill="#98c379"/>
+    <circle cx="88" cy="98" r="6" fill="#c678dd"/>
+    <circle cx="106" cy="98" r="6" fill="#56b6c2"/>
+  </g>
+</svg>
