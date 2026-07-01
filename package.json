@@ -4,6 +4,11 @@
   "description": "A darkened, higher-contrast variant of One Dark, ported from the Zed theme by pavles6.",
   "version": "0.1.0",
   "publisher": "craft-labs",
+  "bugs": {
+    "url": "https://github.com/walidsi/one-dark-darkened/issues"
+  },
+  "homepage": "https://github.com/walidsi/one-dark-darkened/blob/main/README.md",
+  "icon": "images/icon.png",
   "engines": {
     "vscode": "^1.70.0"
   },
