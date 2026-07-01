@@ -3,9 +3,8 @@
 A VS Code color theme ported from [pavles6/one-dark-darkened](https://github.com/pavles6/one-dark-darkened),
 a darkened, higher-contrast variant of One Dark originally made for [Zed](https://zed.dev).
 
-This is an unofficial port: colors were mapped by hand from the Zed theme's `style` and `syntax`
-sections to VS Code's `colors` and `tokenColors` schema, since the two editors use different
-theming formats.
+This is an unofficial port: colors were mapped from the Zed theme's `style` and `syntax`
+sections to VS Code's `colors` and `tokenColors` schema.
 
 
 ## Notes
